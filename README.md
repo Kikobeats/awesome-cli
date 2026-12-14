@@ -133,6 +133,7 @@
 - [share](https://github.com/marionebl/share-cli) - Quickly share files from your command line.
 - [spot](https://github.com/rauchg/spot) - Tiny search utility.
 - [zoxide](https://github.com/ajeetdsouza/zoxide) - A smarter cd command. Works on all major shells.
+- [kugu](https://github.com/kugu-ai/kugu-cli) - Design coordinated 1320x2868 iPhone App Store screenshots from an App Store URL or three captures.
 
 ## Bibliography
 
