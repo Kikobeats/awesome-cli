@@ -133,6 +133,7 @@
 - [share](https://github.com/marionebl/share-cli) - Quickly share files from your command line.
 - [spot](https://github.com/rauchg/spot) - Tiny search utility.
 - [zoxide](https://github.com/ajeetdsouza/zoxide) - A smarter cd command. Works on all major shells.
+- [pentool](https://github.com/DrXOps/pentool) - Terminal UI toolkit for web pentesting: intercepting proxy, repeater, intruder and scanner.
 
 ## Bibliography
 
