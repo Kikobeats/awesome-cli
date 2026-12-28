@@ -2,7 +2,6 @@
 
 > A curated list of things related with Command Line Interfaces (CLI).
 
-- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 ## Contents
 
 - [Animation](#animation)
@@ -134,6 +133,7 @@
 - [share](https://github.com/marionebl/share-cli) - Quickly share files from your command line.
 - [spot](https://github.com/rauchg/spot) - Tiny search utility.
 - [zoxide](https://github.com/ajeetdsouza/zoxide) - A smarter cd command. Works on all major shells.
+- [BloodKit](https://github.com/z99wE/BloodKit) - Package WebAssembly modules for npm and check exported function ABI compatibility.
 
 ## Bibliography
 
