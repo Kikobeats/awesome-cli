@@ -133,6 +133,7 @@
 - [share](https://github.com/marionebl/share-cli) - Quickly share files from your command line.
 - [spot](https://github.com/rauchg/spot) - Tiny search utility.
 - [zoxide](https://github.com/ajeetdsouza/zoxide) - A smarter cd command. Works on all major shells.
+- [BloodKit](https://github.com/z99wE/BloodKit) - Package WebAssembly modules for npm and check exported function ABI compatibility.
 
 ## Bibliography
 
